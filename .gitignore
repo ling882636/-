@@ -1,0 +1,34 @@
+# =========================
+# Build outputs
+# =========================
+*.o
+*.d
+*.crf
+*.dep
+*.lst
+*.map
+*.axf
+*.elf
+*.hex
+*.bin
+
+# =========================
+# Keil MDK
+# =========================
+MDK-ARM/Debug/
+MDK-ARM/Objects/
+MDK-ARM/Listings/
+MDK-ARM/RTE/
+MDK-ARM/*.uvoptx
+MDK-ARM/*.uvgui.*
+
+# =========================
+# VSCode
+# =========================
+.vscode/
+
+# =========================
+# Logs
+# =========================
+*.log
+*.lock
