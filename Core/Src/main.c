@@ -23,7 +23,7 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-
+#include "Com_debug.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -92,7 +92,9 @@ int main(void)
   MX_USART2_UART_Init();
   /* USER CODE BEGIN 2 */
   //实现日志输出打印
-  HAL_UART_Transmit(&huart2,(uint8_t*)"Hello World!\n",13,1000);
+  //HAL_UART_Transmit(&huart2,(uint8_t*)"Hello World!\n",13,1000);
+  //使用c语言的标准输入输出函数进行调试日志输�?
+  debug_printf("Hello World!\n");
   /* USER CODE END 2 */
 
   /* Infinite loop */
